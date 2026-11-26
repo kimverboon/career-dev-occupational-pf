@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101d32">
+<title>Kim Verboon - Occupational Profile</title>
+<style>
+:root{
+ --navy:#101d32;--navy2:#182943;--ink:#17243a;--muted:#718096;--line:#e4eaf1;
+ --paper:#f4f7fb;--white:#fff;--teal:#16a6a0;--blue:#477be8;--violet:#8b6ce0;
+ --amber:#e4a344;--green:#4baf83;--shadow:0 12px 35px rgba(27,48,78,.08);
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+button,input{font:inherit}a{color:inherit}
+.app{min-height:100vh;display:grid;grid-template-columns:260px 1fr}
+.sidebar{background:var(--navy);color:#eaf1fa;padding:28px 20px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.02em;font-size:16px;margin:0 8px 38px}
+.brand-mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#36c7bc,#477be8);display:grid;place-items:center;color:white;font-size:17px}
+.side-label{font-size:10px;text-transform:uppercase;letter-spacing:.16em;color:#8192aa;margin:0 12px 10px}
+.nav{display:grid;gap:5px}.nav a{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:10px;text-decoration:none;color:#b9c6d8;font-size:13px;transition:.2s}
+.nav a:hover,.nav a.active{background:#223651;color:#fff}.nav .ico{width:20px;text-align:center;font-size:16px}
+.side-bottom{margin-top:auto;border-top:1px solid #2a3a52;padding:18px 10px 0;color:#91a1b7;font-size:11px}
+.main{min-width:0}.topbar{height:68px;background:#ffffffd9;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,4vw,54px);position:sticky;top:0;z-index:5}
+.crumb{font-size:12px;color:var(--muted)}.crumb strong{color:var(--ink)}
+.top-actions{display:flex;gap:9px}.btn{border:1px solid var(--line);background:white;border-radius:9px;padding:8px 12px;font-size:12px;color:var(--ink);cursor:pointer}.btn:hover{border-color:#9bb2d0}
+.content{max-width:1280px;margin:auto;padding:34px clamp(20px,4vw,54px) 60px}
+.hero{background:linear-gradient(120deg,#13243d 0%,#1d3d5d 58%,#176c75 100%);color:white;border-radius:20px;padding:32px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.hero:after{content:"";position:absolute;width:380px;height:380px;border:1px solid #ffffff20;border-radius:50%;right:-100px;top:-210px;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff06}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;position:relative;z-index:1}
+.eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:.18em;color:#9bdedb;font-weight:700}
+.hero h1{font-size:clamp(28px,4vw,43px);line-height:1.12;margin:9px 0 8px;letter-spacing:-.035em}
+.subtitle{color:#c3d6e8;font-size:14px;max-width:700px}
+.avatar{width:58px;height:58px;border-radius:17px;background:#ffffff18;border:1px solid #ffffff35;display:grid;place-items:center;font-size:22px;font-weight:800;flex-shrink:0}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;position:relative;z-index:1}
+.hero-tags span{font-size:11px;padding:6px 10px;border-radius:20px;background:#ffffff16;border:1px solid #ffffff24;color:#e5f4f4}
+.hero-foot{display:flex;gap:26px;flex-wrap:wrap;margin-top:26px;padding-top:18px;border-top:1px solid #ffffff25;position:relative;z-index:1}
+.hero-stat b{display:block;font-size:18px}.hero-stat small{color:#b4c8d9;font-size:10px;text-transform:uppercase;letter-spacing:.1em}
+.section{margin-top:30px;scroll-margin-top:88px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:15px}
+.section-head h2{font-size:18px;margin:0;letter-spacing:-.02em}.section-head p{margin:3px 0 0;color:var(--muted);font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:15px;padding:20px;box-shadow:0 4px 18px rgba(28,48,76,.035);min-width:0}
+.span-8{grid-column:span 8}.span-7{grid-column:span 7}.span-6{grid-column:span 6}.span-5{grid-column:span 5}.span-4{grid-column:span 4}.span-12{grid-column:span 12}
+.card-title{font-size:13px;font-weight:750;margin:0 0 5px}.card-sub{font-size:11px;color:var(--muted);margin:0 0 16px}
+.intro{font-size:14px;color:#42536a;max-width:850px;margin:0}
+.domain-list{display:flex;flex-wrap:wrap;gap:9px}.domain{display:flex;align-items:center;gap:9px;border:1px solid var(--line);padding:11px 13px;border-radius:11px;font-size:12px;font-weight:650;background:#fbfcfe}.domain i{width:8px;height:8px;border-radius:50%;background:var(--teal)}
+.skill-toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:14px}.search{flex:1;min-width:180px;border:1px solid var(--line);border-radius:9px;padding:9px 11px;background:#fbfcfe;font-size:12px;outline:none}.search:focus{border-color:var(--blue)}
+.filters{display:flex;gap:5px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:#fff;color:#617188;border-radius:20px;padding:7px 10px;font-size:10px;cursor:pointer}.filter.active{background:#172b46;color:#fff;border-color:#172b46}
+.skill-group{margin-top:17px}.skill-group:first-of-type{margin-top:0}.group-head{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:800;color:#52637a;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}.dot{width:8px;height:8px;border-radius:50%}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{display:inline-flex;align-items:center;gap:6px;text-decoration:none;border:1px solid #e3eaf2;background:#f8fafd;border-radius:8px;padding:7px 10px;font-size:11px;color:#33445c;transition:.18s;cursor:pointer}.chip:hover{background:#eaf3ff;border-color:#a9c7ee;color:#205db5;transform:translateY(-1px)}.chip:after{content:"↗";font-size:10px;color:#8da0b7}
+.chart-wrap{height:245px;position:relative}.chart-wrap svg{width:100%;height:100%;overflow:visible}.legend{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}.legend span{font-size:10px;color:#66758a;display:flex;align-items:center;gap:6px}.legend i{width:8px;height:8px;border-radius:3px;display:inline-block}
+.metric-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.metric{background:#f7f9fc;border-radius:10px;padding:12px}.metric b{font-size:19px;display:block}.metric small{font-size:10px;color:var(--muted)}
+.qual{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line)}.qual:last-child{border:0;padding-bottom:0}.level{width:43px;height:43px;display:grid;place-items:center;border-radius:12px;font-weight:850;font-size:18px;flex-shrink:0}.l6{background:#e7f0ff;color:#3868bb}.l7{background:#e4f6f1;color:#16836f}.qual b{font-size:12px}.qual p{margin:3px 0 0;font-size:11px;color:var(--muted)}
+.transversal{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.trans-item{border:1px solid var(--line);border-radius:10px;padding:11px;font-size:11px;display:flex;align-items:center;gap:8px}.trans-item span{color:var(--teal);font-weight:900}
+.footer{margin-top:28px;text-align:center;color:#91a0b3;font-size:10px}
+.toast{position:fixed;bottom:22px;right:22px;background:#142740;color:white;padding:11px 15px;border-radius:10px;font-size:12px;box-shadow:var(--shadow);opacity:0;transform:translateY(8px);transition:.2s;pointer-events:none;z-index:20}.toast.show{opacity:1;transform:translateY(0)}
+@media(max-width:900px){.app{grid-template-columns:76px 1fr}.sidebar{padding:22px 10px;align-items:center}.brand{margin:0 0 34px}.brand-name,.side-label,.nav-label,.side-bottom{display:none}.nav a{justify-content:center;padding:12px}.nav .ico{font-size:18px}.span-8,.span-7,.span-6,.span-5,.span-4{grid-column:span 12}}
+@media(max-width:560px){.app{display:block}.sidebar{display:none}.topbar{height:56px;padding:0 16px}.content{padding:20px 14px 40px}.hero{padding:23px 20px}.hero-top{gap:10px}.avatar{width:45px;height:45px}.hero-foot{gap:16px}.card{padding:16px}.metric-row{grid-template-columns:repeat(3,1fr)}.transversal{grid-template-columns:1fr}}
+@media print{.sidebar,.topbar,.skill-toolbar,.top-actions{display:none!important}.app{display:block}.content{padding:0;max-width:none}.hero,.card{box-shadow:none;break-inside:avoid}.chip{color:#222}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+ <div class="side-label">PROFILE MENU</div>
+ <nav class="nav">
+  <a class="active" href="#overview"><span class="ico">⌂</span><span class="nav-label">Overview</span></a>
+  <a href="#domains"><span class="ico">◎</span><span class="nav-label">Application domains</span></a>
+  <a href="#knowledge"><span class="ico">▦</span><span class="nav-label">Knowledge & skills</span></a>
+  <a href="#analytics"><span class="ico">▥</span><span class="nav-label">Skill analytics</span></a>
+  <a href="#qualifications"><span class="ico">◇</span><span class="nav-label">Qualifications</span></a>
+  <a href="#transversal"><span class="ico">✳</span><span class="nav-label">Transversal skills</span></a>
+ </nav>
+ <div class="side-bottom">Occupational Profile<br>26 November, 2026</div>
+</aside>
+<main class="main">
+ <!-- <header class="topbar"><div class="crumb">Occupational Profile&nbsp;/&nbsp;<strong>Kim Verboon</strong></div><div class="top-actions"><button class="btn" onclick="window.print()">↗ Export / Print</button></div></header> -->
+ <div class="content">
+  <section class="hero" id="overview">
+   <div class="hero-top"><div><div class="eyebrow">Occupational profile · Digital Earth</div><h1>AI & Earth Observation<br>Specialist</h1><div class="subtitle">Emerging AI and EO specialist with a solid background in AI and currently pursuing the Erasmus Mundus Copernicus Master in Digital Earth, with a specialisation in AI4EO.</div></div><div class="avatar">KV</div></div>
+   <div class="hero-tags"><span>Copernicus</span><span>Earth Observation</span><span>Machine Learning</span><span>Artificial Intelligence</span><span>XR</span></div>
+   <div class="hero-foot"><div class="hero-stat"><b>2</b><medium>Application domains</medium></div><div class="hero-stat"><b>2</b><medium>Qualifications</medium></div><div class="hero-stat"><b>4</b><medium>Knowledge clusters</medium></div><div class="hero-stat"><b>6</b><medium>Transversal skills</medium></div></div>
+  </section>
+
+  <section class="section" id="domains"><div class="section-head"><div><h2>Application domains</h2><p>Fields where your knowledge and capabilities can be applied</p></div></div>
+   <div class="card"><div class="domain-list"><div class="domain"><i></i>Environmental sciences</div><div class="domain"><i style="background:var(--blue)"></i>Software and applications development and analysis</div></div></div>
+  </section>
+
+  <section class="section" id="knowledge"><div class="section-head"><div><h2>Knowledge & competencies</h2><p>Explore related concepts in the GIST Body of Knowledge. Each concept page also shows its superconcepts.</p></div></div>
+   <div class="card">
+    <div class="skill-toolbar"><input class="search" id="skillSearch" placeholder="Search knowledge and skills…" aria-label="Search skills"><div class="filters" id="filters"></div></div>
+    <div id="skillGroups"></div>
+   </div>
+  </section>
+
+  <section class="section" id="analytics"><div class="section-head"><div><h2>Skills analysis</h2><p>Distribution of the knowledge areas and competencies listed in this profile</p></div></div>
+   <div class="grid">
+    <div class="card span-7"><h3 class="card-title">Knowledge & skill distribution</h3><p class="card-sub">Number of listed items by competency cluster</p><div class="chart-wrap" id="barChart"></div><div class="legend" id="barLegend"></div></div>
+    <div class="card span-5"><h3 class="card-title">Competency balance</h3><p class="card-sub">Relative share of the listed knowledge clusters</p><div class="chart-wrap" id="donutChart"></div><div class="legend" id="donutLegend"></div></div>
+   </div>
+   <div class="metric-row">
+    <div class="metric"><b id="totalSkills">0</b><medium>Knowledge items</medium></div>
+    <div class="metric"><b>2</b><medium>Application domains</medium></div>
+    <div class="metric"><b>6</b><medium>Transversal competencies</medium></div>
+   </div>
+  </section>
+
+  <section class="section" id="qualifications"><div class="section-head"><div><h2>Qualifications & EQF</h2><p>Education pathway and European Qualifications Framework levels</p></div></div>
+   <div class="card">
+    <div class="qual"><div class="level l6">6</div><div><b>BSc Cognitive Science and Artificial Intelligence</b><p>Tilburg University · 2021–2025 · Completed qualification · EQF Level 6</p></div></div>
+    <div class="qual"><div class="level l7">7</div><div><b>Erasmus Mundus Copernicus Master in Digital Earth</b><p>Paris Lodron University of Salzburg · 2026–current · In progress · Target EQF Level 7</p></div></div>
+   </div>
+  </section>
+
+  <section class="section" id="transversal"><div class="section-head"><div><h2>Transversal skills</h2><p>Transferable capabilities that support effective professional practice</p></div></div>
+   <div class="card"><div class="transversal" id="transversalList"></div></div>
+  </section>
+ </div>
+</main>
+</div>
+<div class="toast" id="toast" role="status">Opening GIST concept…</div>
+<script>
+const groups = [
+ {name:"Geospatial information & GIS",color:"#16a6a0",skills:["Geographic Information Science and Technology","Design and Setup of Geographic Information Systems","Geospatial Data","Web-based GI","Image processing and analysis","Platforms, sensors and digital imagery"]},
+ {name:"Remote sensing & satellite systems",color:"#477be8",skills:["Remote Sensing","Satellite Systems","Space Segment (Satellite Systems)","Basics of Optical Remote Sensing","Electromagnetic spectrum","Solar radiation at the Top of Atmosphere","Solar spectrum","Basics of microwave remote sensing","Principles of Synthetic Aperture Radar (SAR)","Passive vs. active sensors","Imaging Radar","LiDAR (Light Detection and Ranging)","Image pre-processing"]},
+ {name:"Artificial intelligence & machine learning",color:"#8b6ce0",skills:["AI algorithms","Machine learning","Deep learning","Artificial Neural Networks","Convolutional neural networks (CNNs)"]},
+ {name:"Professional & analytical capabilities",color:"#e4a344",skills:["Analytical thinking","Critical thinking","Communication","Pragmatic approach","Problem-solving","Teamwork","Research skills","Data collection and processing"]}
+];
+const concepts = {
+ GIST:"Geographic Information Science and Technology",
+ DA:"Design and Setup of Geographic Information Systems",
+ GD:"Geospatial Data",
+ WB:"Web-based GI",
+ IP:"Image processing and analysis",
+ PS:"Platforms, sensors and digital imagery",
+ SA:"Satellite Systems",
+ PP:"Physical principles",
+ AM:"Analytical Methods",
+ GC:"Geocomputation"
+};
+const skillConcepts = {
+ "Geographic Information Science and Technology":"GIST",
+ "Design and Setup of Geographic Information Systems":"DA",
+ "Geospatial Data":"GD",
+ "Web-based GI":"WB",
+ "Image processing and analysis":"IP",
+ "Platforms, sensors and digital imagery":"PS",
+ "Remote Sensing":"GD",
+ "Satellite Systems":"SA",
+ "Space Segment (Satellite Systems)":"SA",
+ "Basics of Optical Remote Sensing":"GD",
+ "Electromagnetic spectrum":"PP",
+ "Solar radiation at the Top of Atmosphere":"PP",
+ "Solar spectrum":"PP",
+ "Basics of microwave remote sensing":"PP",
+ "Principles of Synthetic Aperture Radar (SAR)":"PP",
+ "Passive vs. active sensors":"PS",
+ "Imaging Radar":"PP",
+ "LiDAR (Light Detection and Ranging)":"PS",
+ "Image pre-processing":"IP",
+ "AI algorithms":"GC",
+ "Machine learning":"GC",
+ "Deep learning":"GC",
+ "Artificial Neural Networks":"GC",
+ "Convolutional neural networks (CNNs)":"GC",
+ "Analytical thinking":"AM",
+ "Critical thinking":"AM",
+ "Communication":"GIST",
+ "Pragmatic approach":"GIST",
+ "Problem-solving":"AM",
+ "Teamwork":"GIST",
+ "Research skills":"AM",
+ "Data collection and processing":"GD",
+ "Attention to detail":"GIST",
+ "Time management":"GIST",
+ "Digital competencies":"GIST",
+ "Active listening":"GIST",
+ "Complex problem solving":"AM",
+ "Reading comprehension":"GIST"
+};
+const transversal=["Attention to detail","Time management","Digital competencies","Active listening","Complex problem solving","Reading comprehension"];
+let activeFilter="All";
+const filters=document.getElementById("filters");
+["All",...groups.map(g=>g.name)].forEach((name,i)=>{const b=document.createElement("button");b.className="filter"+(i===0?" active":"");b.textContent=i===0?"All":name.split(" ")[0];b.title=name;b.onclick=()=>{activeFilter=name;document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x===b));renderSkills()};filters.appendChild(b)});
+function conceptUrl(skill){return "https://geospacebok.eu/"+skillConcepts[skill]}
+function renderSkills(){
+ const q=document.getElementById("skillSearch").value.toLowerCase();const root=document.getElementById("skillGroups");root.innerHTML="";
+ groups.filter(g=>activeFilter==="All"||g.name===activeFilter).forEach(g=>{
+  const items=g.skills.filter(s=>s.toLowerCase().includes(q));if(!items.length)return;
+  const section=document.createElement("div");section.className="skill-group";
+  const head=document.createElement("div");head.className="group-head";head.innerHTML=`<i class="dot" style="background:${g.color}"></i>${g.name} <span style="color:#9aa8b9;font-weight:500">(${items.length})</span>`;
+  const chips=document.createElement("div");chips.className="chips";
+  items.forEach(s=>{const code=skillConcepts[s];const a=document.createElement("a");a.className="chip";a.href=conceptUrl(s);a.target="_blank";a.rel="noopener noreferrer";a.textContent=s;a.title="Open ["+code+"] "+concepts[code]+" and its superconcepts in the GIST BoK";a.addEventListener("click",()=>showToast("Opening GIST concept: ["+code+"] "+concepts[code]));chips.appendChild(a)});
+  section.append(head,chips);root.appendChild(section);
+ });
+ if(!root.children.length)root.innerHTML='<p style="font-size:12px;color:#8290a2">No matching skills. Try another search term.</p>';
+}
+document.getElementById("skillSearch").addEventListener("input",renderSkills);renderSkills();
+document.getElementById("transversalList").innerHTML=transversal.map(s=>{const code=skillConcepts[s];return `<a class="trans-item" href="${conceptUrl(s)}" target="_blank" rel="noopener noreferrer" style="text-decoration:none" title="Open [${code}] ${concepts[code]} and its superconcepts in the GIST BoK" onclick="showToast('Opening GIST concept: [${code}] ${concepts[code]}')"><span>↗</span>${s}</a>`}).join("");
+const colors=groups.map(g=>g.color), counts=groups.map(g=>g.skills.length), total=counts.reduce((a,b)=>a+b,0);
+document.getElementById("totalSkills").textContent=total;
+function renderBar(){
+ const w=620,h=245,left=190,right=35,top=12,row=48,max=Math.max(...counts),barW=w-left-right;
+ let s=`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Horizontal bar chart of skills by category">`;
+ [0,.25,.5,.75,1].forEach(t=>{let x=left+t*barW;s+=`<line x1="${x}" y1="0" x2="${x}" y2="${h-24}" stroke="#edf1f6"/><text x="${x}" y="${h-5}" fill="#8997a9" font-size="10" text-anchor="middle">${Math.round(max*t)}</text>`});
+ groups.forEach((g,i)=>{let y=top+i*row,ww=counts[i]/max*barW;s+=`<text x="${left-10}" y="${y+17}" fill="#53647a" font-size="11" text-anchor="end">${g.name.length>25?g.name.slice(0,24)+"…":g.name}</text><rect x="${left}" y="${y}" width="${barW}" height="22" rx="6" fill="#f0f3f7"/><rect x="${left}" y="${y}" width="${ww}" height="22" rx="6" fill="${g.color}"/><text x="${left+ww+8}" y="${y+16}" fill="#34445a" font-size="11" font-weight="700">${counts[i]}</text>`});
+ s+="</svg>";document.getElementById("barChart").innerHTML=s;
+ document.getElementById("barLegend").innerHTML=groups.map(g=>`<span><i style="background:${g.color}"></i>${g.name}</span>`).join("");
+}
+function renderDonut(){
+ const r=76,cx=145,cy=112,circ=2*Math.PI*r;let offset=0;
+ let svg=`<svg viewBox="0 0 300 230" role="img" aria-label="Donut chart showing the share of listed skills in each category"><circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#edf1f6" stroke-width="23"/>`;
+ groups.forEach((g,i)=>{let len=counts[i]/total*circ;svg+=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${g.color}" stroke-width="23" stroke-dasharray="${len} ${circ-len}" stroke-dashoffset="${-offset}" transform="rotate(-90 ${cx} ${cy})"/>`;offset+=len});
+ svg+=`<text x="${cx}" y="${cy-2}" text-anchor="middle" fill="#1b2b42" font-size="27" font-weight="800">${total}</text><text x="${cx}" y="${cy+17}" text-anchor="middle" fill="#8290a2" font-size="10">listed items</text></svg>`;
+ document.getElementById("donutChart").innerHTML=svg;
+ document.getElementById("donutLegend").innerHTML=groups.map((g,i)=>`<span><i style="background:${g.color}"></i>${g.name.split(" ")[0]} · ${Math.round(counts[i]/total*100)}%</span>`).join("");
+}
+renderBar();renderDonut();
+function showToast(t){const el=document.getElementById("toast");el.textContent=t;el.classList.add("show");clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.classList.remove("show"),1800)}
+const navLinks=[...document.querySelectorAll(".nav a")];const sections=navLinks.map(a=>document.querySelector(a.getAttribute("href")));
+window.addEventListener("scroll",()=>{let current=sections.filter(s=>s&&s.getBoundingClientRect().top<150).pop();navLinks.forEach(a=>a.classList.toggle("active",current&&a.getAttribute("href")==="#"+current.id))},{passive:true});
+</script>
+</body>
+</html>
