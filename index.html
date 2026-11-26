@@ -78,26 +78,26 @@ button,input{font:inherit}a{color:inherit}
  <!-- <header class="topbar"><div class="crumb">Occupational Profile&nbsp;/&nbsp;<strong>Kim Verboon</strong></div><div class="top-actions"><button class="btn" onclick="window.print()">↗ Export / Print</button></div></header> -->
  <div class="content">
   <section class="hero" id="overview">
-   <div class="hero-top"><div><div class="eyebrow">Occupational profile · Digital Earth</div><h1>AI & Earth Observation<br>Specialist</h1><div class="subtitle">Emerging AI and EO specialist with a solid background in AI and currently pursuing the Erasmus Mundus Copernicus Master in Digital Earth, with a specialisation in AI4EO.</div></div><div class="avatar">KV</div></div>
-   <div class="hero-tags"><span>Copernicus</span><span>Earth Observation</span><span>Machine Learning</span><span>Artificial Intelligence</span><span>XR</span></div>
+   <div class="hero-top"><div><div class="eyebrow">Occupational profile · Copernicus Master in Digital Earth</div><h1>AI & Earth Observation<br>Specialist</h1><div class="subtitle">An emerging AI and EO specialist with a solid background in AI and currently pursuing the Erasmus Mundus Copernicus Master in Digital Earth, with a specialisation in AI4EO. Combines knowledge of AI and remote sensing within the field of Earth Observation to contribute to solutions for environmental challenges.</div></div><div class="avatar">KV</div></div>
+   <div class="hero-tags"><span>Copernicus</span><span>Earth Observation</span><span>Machine Learning</span><span>Artificial Intelligence</span><span>Extended Reality</span></div>
    <div class="hero-foot"><div class="hero-stat"><b>2</b><medium>Application domains</medium></div><div class="hero-stat"><b>2</b><medium>Qualifications</medium></div><div class="hero-stat"><b>4</b><medium>Knowledge clusters</medium></div><div class="hero-stat"><b>6</b><medium>Transversal skills</medium></div></div>
   </section>
 
-  <section class="section" id="domains"><div class="section-head"><div><h2>Application domains</h2><p>Fields where your knowledge and capabilities can be applied</p></div></div>
+  <section class="section" id="domains"><div class="section-head"><div><h2>Application domains:</h2></div></div>
    <div class="card"><div class="domain-list"><div class="domain"><i></i>Environmental sciences</div><div class="domain"><i style="background:var(--blue)"></i>Software and applications development and analysis</div></div></div>
   </section>
 
-  <section class="section" id="knowledge"><div class="section-head"><div><h2>Knowledge & competencies</h2><p>Explore related concepts in the GIST Body of Knowledge. Each concept page also shows its superconcepts.</p></div></div>
+  <section class="section" id="knowledge"><div class="section-head"><div><h2>Knowledge:</h2></div></div>
    <div class="card">
     <div class="skill-toolbar"><input class="search" id="skillSearch" placeholder="Search knowledge and skills…" aria-label="Search skills"><div class="filters" id="filters"></div></div>
     <div id="skillGroups"></div>
    </div>
   </section>
 
-  <section class="section" id="analytics"><div class="section-head"><div><h2>Skills analysis</h2><p>Distribution of the knowledge areas and competencies listed in this profile</p></div></div>
+  <section class="section" id="analytics"><div class="section-head"><div><h2>Skills:</h2></div></div>
    <div class="grid">
-    <div class="card span-7"><h3 class="card-title">Knowledge & skill distribution</h3><p class="card-sub">Number of listed items by competency cluster</p><div class="chart-wrap" id="barChart"></div><div class="legend" id="barLegend"></div></div>
-    <div class="card span-5"><h3 class="card-title">Competency balance</h3><p class="card-sub">Relative share of the listed knowledge clusters</p><div class="chart-wrap" id="donutChart"></div><div class="legend" id="donutLegend"></div></div>
+    <div class="card span-7"><h3 class="card-title">Knowledge and skill distribution</h3><p class="card-sub">Number of items per competency cluster</p><div class="chart-wrap" id="barChart"></div><div class="legend" id="barLegend"></div></div>
+    <div class="card span-5"><h3 class="card-title">Competency balance</h3><p class="card-sub">Distribution of the knowledge clusters</p><div class="chart-wrap" id="donutChart"></div><div class="legend" id="donutLegend"></div></div>
    </div>
    <div class="metric-row">
     <div class="metric"><b id="totalSkills">0</b><medium>Knowledge items</medium></div>
@@ -106,14 +106,14 @@ button,input{font:inherit}a{color:inherit}
    </div>
   </section>
 
-  <section class="section" id="qualifications"><div class="section-head"><div><h2>Qualifications & EQF</h2><p>Education pathway and European Qualifications Framework levels</p></div></div>
+  <section class="section" id="qualifications"><div class="section-head"><div><h2>Qualifications:</h2></div></div>
    <div class="card">
-    <div class="qual"><div class="level l6">6</div><div><b>BSc Cognitive Science and Artificial Intelligence</b><p>Tilburg University · 2021–2025 · Completed qualification · EQF Level 6</p></div></div>
-    <div class="qual"><div class="level l7">7</div><div><b>Erasmus Mundus Copernicus Master in Digital Earth</b><p>Paris Lodron University of Salzburg · 2026–current · In progress · Target EQF Level 7</p></div></div>
+    <div class="qual"><div class="level l6">6</div><div><b>BSc Cognitive Science and Artificial Intelligence</b><p>Tilburg University (2021 – 2025) - EQF Level 6</p></div></div>
+    <div class="qual"><div class="level l7">7</div><div><b>Erasmus Mundus Copernicus Master in Digital Earth</b><p>Paris Lodron University of Salzburg (2026 – current) - EQF Level 7</p></div></div>
    </div>
   </section>
 
-  <section class="section" id="transversal"><div class="section-head"><div><h2>Transversal skills</h2><p>Transferable capabilities that support effective professional practice</p></div></div>
+  <section class="section" id="transversal"><div class="section-head"><div><h2>Transversal skills:</h2></div></div>
    <div class="card"><div class="transversal" id="transversalList"></div></div>
   </section>
  </div>
@@ -122,10 +122,10 @@ button,input{font:inherit}a{color:inherit}
 <div class="toast" id="toast" role="status">Opening GIST concept…</div>
 <script>
 const groups = [
- {name:"Geospatial information & GIS",color:"#16a6a0",skills:["Geographic Information Science and Technology","Design and Setup of Geographic Information Systems","Geospatial Data","Web-based GI","Image processing and analysis","Platforms, sensors and digital imagery"]},
- {name:"Remote sensing & satellite systems",color:"#477be8",skills:["Remote Sensing","Satellite Systems","Space Segment (Satellite Systems)","Basics of Optical Remote Sensing","Electromagnetic spectrum","Solar radiation at the Top of Atmosphere","Solar spectrum","Basics of microwave remote sensing","Principles of Synthetic Aperture Radar (SAR)","Passive vs. active sensors","Imaging Radar","LiDAR (Light Detection and Ranging)","Image pre-processing"]},
- {name:"Artificial intelligence & machine learning",color:"#8b6ce0",skills:["AI algorithms","Machine learning","Deep learning","Artificial Neural Networks","Convolutional neural networks (CNNs)"]},
- {name:"Professional & analytical capabilities",color:"#e4a344",skills:["Analytical thinking","Critical thinking","Communication","Pragmatic approach","Problem-solving","Teamwork","Research skills","Data collection and processing"]}
+ {name:"GIS",color:"#16a6a0",skills:["Geographic Information Science and Technology","Design and Setup of Geographic Information Systems","Geospatial Data","Web-based GI","Image processing and analysis","Platforms, sensors and digital imagery"]},
+ {name:"Remote Sensing",color:"#477be8",skills:["Remote Sensing","Satellite Systems","Space Segment (Satellite Systems)","Basics of Optical Remote Sensing","Electromagnetic spectrum","Solar radiation at the Top of Atmosphere","Solar spectrum","Basics of microwave remote sensing","Principles of Synthetic Aperture Radar (SAR)","Passive vs. active sensors","Imaging Radar","LiDAR (Light Detection and Ranging)","Image pre-processing"]},
+ {name:"AI",color:"#8b6ce0",skills:["AI algorithms","Machine learning","Deep learning","Artificial Neural Networks","Convolutional neural networks (CNNs)"]},
+ {name:"Other & analytical capabilities",color:"#e4a344",skills:["Analytical thinking","Critical thinking","Communication","Pragmatic approach","Problem-solving","Teamwork","Research skills","Data collection and processing"]}
 ];
 const concepts = {
  GIST:"Geographic Information Science and Technology",
